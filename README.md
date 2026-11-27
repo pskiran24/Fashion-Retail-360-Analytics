@@ -7,6 +7,9 @@ An end-to-end retail business intelligence project built using **Microsoft SQL S
 Fashion Retail 360° Analytics transforms a product catalogue and simulated retail transactions into an interactive business intelligence solution.
 
 The project covers the complete analytics workflow, including data preparation, database design, SQL analysis, data modelling, DAX measures, and interactive dashboard development.
+<img width="1332" height="746" alt="executive_overview" src="https://github.com/user-attachments/assets/0251dc27-eeb8-43cc-9dd7-c80051ee47e3" />
+<img width="1332" height="747" alt="product_brand_analytics" src="https://github.com/user-attachments/assets/d46c0118-44d6-4b72-aa7c-1f8398e48ae2" />
+<img width="1320" height="743" alt="customer_analytics" src="https://github.com/user-attachments/assets/dc60cabf-baa9-4242-a3f0-931f775dd61d" />
 
 ## Business Objectives
 
